@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Web Page</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <img
+          class="logo"
+          src="data:image/jpeg;base64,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"
+          alt="Logo Teknik Widya Karya"
+        />
+      </div>
+    <div class="Tampilan-atas">
+      <div class="video-bg">
+        <video autoplay loop muted playsinline>
+          <source
+            src="D:\Kulia\Semester 3\Dasar Pemrograman Web\Project UTS\1025.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <div class="dropdown">
+          <button class="dropbtn">Menu</button>
+          <div class="dropdown-content">
+            <a href="#beranda">Beranda</a>
+            <a href="#">Profil</a>
+            <a href="#fakultas">Fakultas</a>
+            <a href="#">OrMawa</a>
+            <a href="#">Fasilitas</a>
+            <a href="#">Berita</a>
+            <a href="#ukt">UKT</a>
+            <a href="#">Beasiswa</a>
+            <a href="#">Registrasi</a>
+          </div>
+        </div>
+        <div class="header-text">
+          <h1>Selamat Datang Di Website Universitas Widya Karya Malang!</h1>
+          <p>Sencia at laborem!</p>
+        </div>
+        <div class="motivasi">
+            <span>Semangat Belajar!</span>
+            <span>Raih Masa Depan Gemilang!</span>
+            <span>Sencia at Laborem!</span>
+            <span>Ora at Labora!</span>
+            <span>Kritis!</span>
+            <span>Jangan Berhenti Belajar</span>
+        </div>
+      </div>
+    </header>
+  <section class="profil">
+    <article class="profil-article">
+       <h2>Profil Universitas Widya Karya</h2>
+      <div class="profil-card">
+      <img src="D:\Kulia\Semester 3\Dasar Pemrograman Web\Project UTS\Universitas Katolik Widya Karya Malang at Dusk.png" alt="">
+    <p>
+      Universitas Katolik Widya Karya
+      Universitas Katolik Widya Karya adalah Universitas yang didirikan pada tahun 1982 dan terletak di Jl. Bondowoso No. 2 Kota Malang.
+      Universitas Katolik Widya Karya Malang merupakan satu-satunya Universitas Katolik yang ada di Kota Malang. Universitas ini berada dibawah naungan Yayasan Perguruan Tinggi Katolik Adisucipto Malang bekerja sama dengan APTIK (Asosiasi Perguruan Tinggi Katolik Indonesia).
+      Yayasan Katolik Adisucipto Malang ini sejak 2022 berada dibawah Konsorsium, yaitu Keuskupan Malang, Ordo Carmel (O.Carm) dan Kongregasi Murid-Murid Tuhan (CDD).
+      Sejak berdiri Universitas Katolik Widya Karya Malang ini telah meluluskan ribuan mahasiswa dari berbagai jurusan yang siap bekerja. Untuk menjawab tantangan jaman dan teknologi masa kini. Unika memiliki jurusan-jurusan yang kompetitif dan unggul.
+    </p>
+      </div>
+    </article>
+  </section>
+  <section id="fakultas" class="fakultas-section">
+  <div class="fakultas-card">
+    <h2 class="fakultas-title">Fakultas Teknik</h2>
+    <div class="fakultas-content">
+      <p>
+        Fakultas Teknik menghasilkan lulusan yang unggul dalam inovasi
+        teknologi dan pembangunan infrastruktur masa depan.
+        <img src="C:\Users\dell\Downloads\2152006099.jpg" alt="">
+      </p>
+      
+      <ul class="info-list">
+        <li>Akreditasi: A</li>
+        <li>Jumlah Prodi: 3</li>
+        <li>Kerjasama Industri Skala Nasional</li>
+      </ul>
+      <button class="fakultas-teknik">Lihat semua prodi</button>
+    </div>
+  </div>
+
+  <div class="fakultas-card">
+    <h2 class="fakultas-title">Fakultas Ekonomi Dan Bisnis</h2>
+    <div class="fakultas-content">
+      <p>
+        Fakultas yang mengembangkan kemampuan bisnis dan manajemen modern
+        berbasis digital ekonomi.
+        <img src="C:\Users\dell\Downloads\64924.jpg" alt="">
+      </p>
+      <ul class="info-list">
+        <li>Akreditasi: B</li>
+        <li>Jumlah Prodi: 2</li>
+        <li>Program Kewirausahaan</li>
+      </ul>
+      <button class="fakultas-ebi">Lihat semua prodi</button>
+    </div>
+  </div>
+  <div class="fakultas-card">
+    <h2 class="fakultas-title">Agribisnis</h2>
+    <div class="fakultas-content">
+      <p>
+        Fakultas yang fokus pada pengelolaan sumber daya alam dan
+        pertanian berkelanjutan.
+        <img src="C:\Users\dell\Downloads\55833.jpg" alt="">
+      </p>
+      <ul class="info-list">
+        <li>Akreditasi: B</li>
+        <li>Jumlah Prodi: 2</li>
+        <li>Kerjasama dengan Petani Lokal</li>
+      </ul>
+      <button class="fakultas-agri">Lihat semua prodi</button>
+  </div>
+  </div>
+  <div class="fakultas-card">
+    <h2 class="fakultas-title">Hukum</h2>
+    <div class="fakultas-content">
+      <p>
+        Fakultas yang membentuk profesional hukum dengan integritas
+        tinggi dan pemahaman mendalam tentang sistem hukum.
+        <img src="C:\Users\dell\Downloads\2149776013.jpg" alt="">
+      </p>
+      <ul class="info-list">
+        <li>Akreditasi: A</li>
+        <li>Jumlah Prodi: 1</li>
+        <li>Program Magang di Lembaga Hukum Terkenal</li>
+      </ul>
+      <button class="fakultas-hukum">Lihat semua prodi</button>
+  </div>
+  </div>
+</section>
+
+<section class="OrMawa">
+    <article class="OrMawa-article">
+       <h2>Organisasi Mahasiswa Widya Karya</h2>
+      <div class="OrMawa-card">  
+    <p>
+      Organisasi Mahasiswa Widya Karya (OrMawa) adalah wadah bagi mahasiswa Universitas Widya Karya untuk mengembangkan potensi diri, berkontribusi dalam kegiatan sosial, dan mempererat tali persaudaraan antar mahasiswa. OrMawa terdiri dari berbagai unit kegiatan mahasiswa yang mencakup bidang akademik, seni, olahraga, dan sosial kemasyarakatan. Melalui OrMawa, mahasiswa dapat mengasah keterampilan kepemimpinan, bekerja dalam tim, serta berpartisipasi dalam berbagai acara dan program yang bermanfaat bagi pengembangan diri dan masyarakat sekitar.
+    </p>
+     <button class="OrMawa">
+        Jelajahi Organisasi Mahasiswa Widya Karya
+      </button>
+      </div>
+    </article>
+</section>
+<section class="Fasilitas-card">
+  <article>
+    <h2>Fasilitas Unggulan di Universitas Widya Karya</h2>
+
+    <div class="Fasilitas">
+
+      <div class="card">
+        <img src="C:\Users\dell\Downloads\20912.jpg" alt="Perpustakaan Modern">
+        <div class="overlay">
+          <h4>Perpustakaan Modern</h4>
+          <p>Koleksi buku, jurnal, dan sumber digital untuk pembelajaran.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="C:\Users\dell\Downloads\13921.jpg" alt="Laboratorium Komputer">
+        <div class="overlay">
+          <h4>Lab Komputer</h4>
+          <p>Perangkat terbaru untuk pengembangan teknologi informasi.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="C:\Users\dell\Downloads\2148776803.jpg" alt="Laboratorium Teknik Sipil">
+        <div class="overlay">
+          <h4>Teknik Sipil</h4>
+          <p>Pengujian material dan struktur untuk penelitian teknik sipil.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="C:\Users\dell\Downloads\13921.jpg" alt="Laboratorium Agribisnis">
+        <div class="overlay">
+          <h4>Agribisnis</h4>
+          <p>Praktikum agribisnis dan pengelolaan sumber daya alam.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="C:\Users\dell\Downloads\99758.jpg" alt="Klinik dan Ruang Sidang Hukum">
+        <div class="overlay">
+          <h4>Hukum</h4>
+          <p>Simulasi persidangan dan konsultasi hukum.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="C:\Users\dell\Downloads\2152001190.jpg" alt="Fasilitas Hukum Tambahan">
+        <div class="overlay">
+          <h4>Hukum</h4>
+          <p>Fasilitas pendukung kegiatan hukum mahasiswa.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="C:\Users\dell\Downloads\2151031927.jpg" alt="Ruang Kelas Manajemen">
+        <div class="overlay">
+          <h4>Manajemen</h4>
+          <p>Ruang kelas modern berteknologi interaktif.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="C:\Users\dell\Downloads\2151031927.jpg" alt="Ruang Seminar Akuntansi">
+        <div class="overlay">
+          <h4>Akuntansi</h4>
+          <p>Seminar dan workshop untuk pengembangan skill.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+</section>
+<section class="berita">
+  <h2>Berita Terkini di UKWK Malang</h2>
+  <article class="article-container">
+    <div class="article">
+      <img src="D:\Kulia\Semester 3\Dasar Pemrograman Web\Project UTS\WhatsApp-Image-2025-10-09-at-13.10.35_76ac1b5e_4_11zon-1024x578.jpg" alt="Kuliah Tamu Bersama Praktisi">
+      <div class="article-content">
+        <h3>Kuliah Tamu Bersama Praktisi Sekaligus Alumni UKWK Malang</h3>
+        <p>Bertempat di Aula St. Thomas Aquinas, pada Kamis, 09 Oktober 2025 telah berlangsung Kuliah Tamu dengan tema “Rekrutmen, Seleksi, dan Interview” yang disampaikan oleh Yohanes Wiwin Setyadi...</p>
+        <a href="#" class="read-more">Baca Selengkapnya</a>
+      </div>
+    </div>
+
+    <div class="article">
+      <img src="D:\Kulia\Semester 3\Dasar Pemrograman Web\Project UTS\IMG_20251003_123445_3_11zon-1536x864.jpg" alt="Awal Bulan Rosario di UKWK">
+      <div class="article-content">
+        <h3>Awal Bulan Rosario dan Seruan Pertobatan di Unika Widya Karya Malang</h3>
+        <p>Menyambut Jumat pertama di bulan Oktober 2025, Unika Widya Karya Malang menggelar perayaan Ekaristi di Aula Santo Thomas Aquino yang juga menandai dimulainya Bulan Rosario...</p>
+        <a href="#" class="read-more">Baca Selengkapnya</a>
+      </div>
+    </div>
+
+    <div class="article">
+      <img src="D:\Kulia\Semester 3\Dasar Pemrograman Web\Project UTS\Screenshot-2025-09-30-171549-1024x557.png" alt="Mubes BPM UKWK Malang">
+      <div class="article-content">
+        <h3>MUBES BPM UKWK Malang: Wujud Demokrasi Mahasiswa</h3>
+        <p>Malang – Badan Perwakilan Mahasiswa (BPM) UKWK Malang menggelar Musyawarah Besar (MUBES) sebagai forum resmi untuk menyampaikan dan membahas program kerja organisasi mahasiswa...</p>
+        <a href="#" class="read-more">Baca Selengkapnya</a>
+      </div>
+    </div>
+  </article>
+</section>
+<table border="1">
+    <tr>
+      <th colspan="2">Biaya Her-Registrasi</th>
+    </tr>
+    <tr>
+      <th>Jenis Biaya</th>
+      <th>Jumlah Biaya</th>
+    </tr>
+    <tr>
+      <td>Almamater, Polo Shirt,Topi, Dasi</td>
+      <td>Rp.900.000,00</td>
+    </tr>
+    <tr>
+      <td>SAPAMABA(Ospek)</td>
+      <td>Rp.250.000,00</td>
+    </tr>
+    <tr>
+      <td>Uang Kegiatan Mahasiswa</td>
+      <td>Rp.350.000,00</td>
+    </tr>
+    <tr>
+      <td>Jumlah</td>
+      <td>Rp.1.500.000,00</td>
+    </tr>
+</table>
+<table border="2">
+<tr>
+  <th colspan="2">Sumbangan Wajib Pendidikan</th>
+</tr>
+<tr>
+  <th>Gelombang</th>
+  <th>Biaya</th>
+</tr>
+<tr>
+  <td>I (oktober 2025-Januari 2026)</td>
+  <td>Rp.1.750.000,00</td>
+</tr>
+<tr>
+  <td>II (Februari 2026-Mei 2026)</td>
+  <td>Rp.2.250.000,00</td>
+</tr>
+<tr>
+  <td>III (Juni 2026-September 2026)</td>
+  <td>Rp.3.000.000,00</td>
+</tr>
+</table>
+<table border="3">
+  <tr>
+    <th colspan="2">SPP</th>
+  </tr>
+  <tr>
+    <th>Nama</th>
+    <th>Jumlah</th>
+  </tr>
+  <tr>
+    <td>Semua Program Study</td>
+    <td>Rp.3.750.000,00</td>
+  </tr>
+  <tr>
+    <td>Uang Ujian</td>
+    <td>Rp.50.000,000/sks</td>
+  </tr>
+</table>
+  <article class="beasiswa">
+  <div class="beasiswa-container">
+    <h3>Jenis-jenis Beasiswa di UKWK Malang</h3>
+    <p>
+      Universitas Katolik Widya Karya (UKWK) Malang menawarkan beberapa jenis beasiswa, termasuk KIP Kuliah untuk calon mahasiswa baru yang memenuhi kriteria, beasiswa pemerintah seperti ADik, dan beasiswa internal seperti Beasiswa Peduli Siswa Prestasi (PSP) bagi mahasiswa yang sudah aktif.
+    </p>
+    <ol>
+      <li><strong>KIP Kuliah:</strong> Beasiswa dari pemerintah yang mencakup biaya kuliah dan uang saku bulanan bagi siswa berprestasi dari keluarga kurang mampu. Pendaftaran dilakukan melalui jalur penerimaan mahasiswa baru UKWK dan pembuatan akun di <a href="https://kip-kuliah.kemdikbud.go.id" target="_blank">kip-kuliah.kemdikbud.go.id</a>.</li>
+      <li><strong>Beasiswa Pemerintah (ADik):</strong> Beasiswa dari kementerian untuk mahasiswa yang memenuhi syarat afirmasi. UKWK memiliki beberapa mahasiswa penerima beasiswa ini.</li>
+      <li><strong>Beasiswa Peduli Siswa Prestasi (PSP):</strong> Beasiswa internal yang diberikan kepada mahasiswa yang memiliki IPK minimal 3.00, berasal dari ekonomi marginal, dan berprestasi akademik maupun non-akademik.</li>
+      <li><strong>Beasiswa Jalur Prestasi:</strong> Jalur khusus bagi mahasiswa berprestasi yang berhak mendapatkan potongan biaya kuliah.</li>
+    </ol>
+  </div>
+</article>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-info">
+      <h3>Universitas Katolik Widya Karya Malang</h3>
+      <p>Jl. Bondowoso No.2, Kel. Gading Kasri, Kec. Klojen,<br>
+      Kota Malang, Jawa Timur 65115</p>
+      <p>📞 Telepon: (0341) 553171</p>
+      <p>✉️ Email: <a href="mailto:info@widyakarya.ac.id">info@widyakarya.ac.id</a></p>
+    </div>
+     <div class="footer-bottom">
+    <p>© 2025 Universitas Katolik Widya Karya Malang. All Rights Reserved.</p>
+    </div>
+  </body>
+</html>
